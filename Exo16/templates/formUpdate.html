@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modifier une personne</title>
+    <!-- Slides 2 et 85 : liaison avec la feuille de style CSS -->
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <!-- Slides 86, 88 et 112 : formulaire envoyé en méthode POST pour l'opération UPDATE -->
+    <form action="{{ url_for('doUpdatePerson') }}" method="post" id="update_form">
+        <!-- Slides 20 et 21 : clé primaire ID permettant de distinguer la ligne -->
+        <div class="form_group">
+            <label for="form_id">ID :</label>
+            <input type="number" name="valId" id="form_id" min="1" required>
+        </div>
+
+        <!-- Slide 19 : colonne Nom -->
+        <div class="form_group">
+            <label for="form_nom">Nom :</label>
+            <input type="text" name="valNom" id="form_nom" required>
+        </div>
+
+        <!-- Slide 19 : colonne Prénom -->
+        <div class="form_group">
+            <label for="form_prenom">Prénom :</label>
+            <input type="text" name="valPrenom" id="form_prenom" required>
+        </div>
+
+        <!-- Slide 19 : colonne Points -->
+        <div class="form_group">
+            <label for="form_points">Points :</label>
+            <input type="number" name="valPoints" id="form_points" min="0" max="20" required>
+        </div>
+
+        {% if error %}
+            <p class="form_error">{{ error }}</p>
+        {% endif %}
+
+        <!-- Slides 111 et 112 : validation de l'opération de mise à jour (UPDATE) -->
+        <div id="btn_container">
+            <button class="btn_update" type="submit">Modifier</button>
+            <a class="btn_cancel" href="{{ url_for('index') }}">Annuler</a>
+        </div>
+    </form>
+</body>
+</html>

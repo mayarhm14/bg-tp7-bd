@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<head>
+</head>
+<body>
+    <!-- Cours Slides 86, 88 et 112 / TP7 Slide 36 : formulaire de mise à jour (UPDATE) envoyé en POST vers /updatePerson -->
+    <form action="/updatePerson" method="POST">
+
+        <!-- Cours Slide 20 / TP7 Slide 36 : champ clé primaire ID (name="valId", id="form_id") -->
+        <label>ID :</label>
+        <input type="number" name="valId" id="form_id">
+        <br><br>
+
+        <!-- Cours Slide 19 / TP7 Slide 36 : champ Nom (name="valNom", id="form_nom") -->
+        <label>Nom :</label>
+        <input type="text" name="valNom" id="form_nom">
+        <br><br>
+
+        <!-- Cours Slide 19 / TP7 Slide 36 : champ Prénom (name="valPrenom", id="form_prenom") -->
+        <label>Prénom :</label>
+        <input type="text" name="valPrenom" id="form_prenom">
+        <br><br>
+
+        <!-- Cours Slide 19 / TP7 Slide 36 : champ Points (name="valPoints", id="form_points") -->
+        <label>Points :</label>
+        <input type="number" name="valPoints" id="form_points">
+        <br><br>
+
+        <!-- TP7 Slide 36 : bouton de soumission "Edit" -->
+        <input type="submit" value="Edit">
+
+    </form>
+
+</body>
+</html>

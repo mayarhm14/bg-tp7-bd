@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Liste des personnes</title>
+</head>
+<body>
+
+    <!-- TP7 Slide 45 : titre de la liste des résultats -->
+    <h1>Result:</h1>
+
+    <!-- Cours Slide 104 / TP7 Slide 45 : tableau HTML affichant les tuples récupérés -->
+    <table border="1">
+        {# Cours Slide 104 / TP7 Slide 45 : boucle sur data pour créer une ligne par personne #}
+        {% for personne in data %}
+        <tr>
+            {# Cours Slides 18, 20, 104 / TP7 Slide 45 : affichage des 4 colonnes (id, nom, prenom, points) #}
+            <td>{{ personne[0] }}</td>
+            <td>{{ personne[1] }}</td>
+            <td>{{ personne[2] }}</td>
+            <td>{{ personne[3] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</body>
+</html>

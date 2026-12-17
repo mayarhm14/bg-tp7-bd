@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supprimer une personne</title>
+    <!-- Slides 2 et 85 : liaison avec la feuille de style CSS -->
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <!-- Slides 86, 88 et 112 : formulaire envoyé en méthode POST pour l'opération DELETE -->
+    <form action="{{ url_for('delete_person') }}" method="post" id="delete_form">
+        <!-- Slides 20 et 21 : clé primaire ID permettant de distinguer la ligne à supprimer -->
+        <div class="form_group">
+            <label for="form_id">ID :</label>
+            <input type="number" name="valId" id="form_id" min="1" required>
+        </div>
+
+        {% if error %}
+            <p class="form_error">{{ error }}</p>
+        {% endif %}
+
+        <!-- Slides 111 et 112 : validation de l'opération de suppression (DELETE) -->
+        <div id="btn_container">
+            <button class="btn_delete" type="submit">Supprimer</button>
+            <a class="btn_cancel" href="{{ url_for('index') }}">Annuler</a>
+        </div>
+    </form>
+</body>
+</html>

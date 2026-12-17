@@ -1,0 +1,178 @@
+/* Tableau */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+thead {
+    background-color: #0788b5;
+    color: white;
+}
+
+.col_number,
+.col_chkbox {
+    text-align: center;
+}
+
+.col_text {
+    text-align: left;
+}
+
+#table_container {
+    font-family: Calibri, sans-serif;
+}
+
+/* Résumé */
+#container_summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: lightgray;
+    padding: 10px;
+    font-family: Calibri, sans-serif;
+}
+
+#container_summary p {
+    margin: 0;
+}
+
+/* Boutons de la page principale */
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin: 15px;
+    font-family: Calibri, sans-serif;
+}
+
+#container_btn .btn_del,
+#container_btn .btn_consol,
+#container_btn .btn_add,
+#container_btn .btn_update {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    height: 34px;
+    padding: 0 14px;
+    border: none;
+    color: white;
+    text-decoration: none;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#container_btn .btn_del {
+    background-color: red;
+}
+
+#container_btn .btn_consol {
+    background-color: rgb(156, 117, 46);
+}
+
+#container_btn .btn_add {
+    background-color: green;
+}
+
+#container_btn .btn_update {
+    background-color: black;
+}
+
+/* Formulaires Ajouter, Supprimer et Modifier */
+#add_form,
+#delete_form,
+#update_form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 360px;
+    box-sizing: border-box;
+    padding: 20px;
+    margin: 30px auto;
+    border: 2px solid black;
+    font-family: Calibri, sans-serif;
+}
+
+#add_form .form_group,
+#delete_form .form_group,
+#update_form .form_group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#add_form label,
+#delete_form label,
+#update_form label {
+    flex: 0 0 75px;
+    white-space: nowrap;
+}
+
+#add_form input,
+#delete_form input,
+#update_form input {
+    flex: 1;
+    min-width: 0;
+    height: 28px;
+    box-sizing: border-box;
+}
+
+#delete_form > p,
+#update_form > p,
+.form_error {
+    margin: 0;
+    color: red;
+    font-family: Calibri, sans-serif;
+}
+
+/* Boutons des formulaires */
+#btn_container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    width: 100%;
+    margin: 0;
+    font-family: Calibri, sans-serif;
+}
+
+#btn_container .btn_add,
+#btn_container .btn_delete,
+#btn_container .btn_cancel,
+#btn_container .btn_update {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 30px;
+    padding: 0 12px;
+    border: 2px solid #cccccc1f;
+    color: white;
+    background-color: #3158d8;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Données JSON */
+#data_json_container {
+    width: 600px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    margin: 30px auto;
+    border: 2px solid black;
+}
+
+#data_json_output {
+    margin: 0 0 20px;
+    white-space: normal;
+    word-break: break-word;
+    font-family: "Times New Roman", serif;
+}

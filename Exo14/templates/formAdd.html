@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajouter une personne</title>
+    <!-- Cours Slides 2 et 85 / TP7 Slide 2 : liaison avec la feuille de style CSS -->
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <!-- Cours Slides 86, 88, 107 et 108 / TP7 Slide 32 : formulaire envoyé en méthode POST vers /addPerson -->
+    <form action="{{ url_for('add_person') }}" method="post" id="add_form">
+        <!-- Cours Slides 19 et 108 / TP7 Slide 32 : champ nom (name="valNom", id="form_nom") -->
+        <div class="form_group">
+            <label for="form_nom">Nom :</label>
+            <input type="text" id="form_nom" name="valNom" required>
+        </div>
+
+        <!-- Cours Slides 19 et 108 / TP7 Slide 32 : champ prénom (name="valPrenom", id="form_prenom") -->
+        <div class="form_group">
+            <label for="form_prenom">Prénom :</label>
+            <input type="text" id="form_prenom" name="valPrenom" required>
+        </div>
+
+        <!-- Cours Slides 19 et 108 / TP7 Slide 32 : champ points (name="valPoints", id="form_points") -->
+        <div class="form_group">
+            <label for="form_points">Points :</label>
+            <input type="number" id="form_points" name="valPoints" min="0" max="20" required>
+        </div>
+
+        {% if error %}
+            <p class="form_error">{{ error }}</p>
+        {% endif %}
+
+        <!-- Cours Slides 111 et 112 / TP7 Slide 49 : validation de l'opération d'insertion (CREATE) et bouton Annuler -->
+        <div id="btn_container">
+            <button class="btn_add" type="submit">Ajouter</button>
+            <a class="btn_cancel" href="{{ url_for('index') }}">Annuler</a>
+        </div>
+    </form>
+</body>
+</html>

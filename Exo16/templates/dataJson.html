@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Données des personnes</title>
+    <!-- Slides 2 et 85 : liaison avec la feuille de style CSS -->
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div id="data_json_container">
+        <p id="data_json_output">{{ json_data | tojson }}</p>
+
+        <div id="btn_container">
+            <a class="btn_cancel" href="{{ url_for('index') }}">Retour</a>
+        </div>
+    </div>
+</body>
+</html>
